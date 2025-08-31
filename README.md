@@ -19,3 +19,4 @@ A lightweight, UART-based debug shell for ESP32 using FreeRTOS. Useful for embed
    ```bash
    git clone https://github.com/ritesh006/esp32_debug_shell.git
    cd esp32_debug_shell
+![alt text](image.png)
